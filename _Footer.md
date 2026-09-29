@@ -1,7 +1,7 @@
 ---
 <p align="center">
-  <img src="`https://img.shields.io/badge/Affronter%20II-AI%20Development%20%26%20Services-d4c5f9?style=flat-square`" alt="Affronter II">
-  <img src="`https://img.shields.io/badge/Computing%20Planet-Mars-orange?style=flat-square`" alt="Mars">
+  <img src="https://img.shields.io/badge/Affronter%20II-AI%20Development%20%26%20Services-d4c5f9?style=flat-square" alt="Affronter II">
+  <img src="https://img.shields.io/badge/Computing%20Planet-Mars-orange?style=flat-square" alt="Mars">
 </p>
 
 <p align="center">
