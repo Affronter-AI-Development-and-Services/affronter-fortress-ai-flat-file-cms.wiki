@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <sub>© 2026 <b>Affronter II | AI-Development and Digital Services</b>. Alle Rechte vorbehalten.</sub><br>
-  <sub>In Kooperation mit <b>Mars Cosmetics</b> & <b>Affronter II Perfumes</b>.</sub><br>
-  <sub><i>Sicherheitszertifiziert nach dem Affronter AI Governance & Security Protokoll.</i></sub>
+  <sub>© 2026 <b>Affronter II | AI-Development and Digital Services</b>. All rights reserved.</sub><br>
+  <sub>In cooperation with <b>Mars Cosmetics</b> & <b>Affronter II Perfumes</b>.</sub><br>
+  <sub><i>Security certified under the Affronter AI Governance & Security Protocol.</i></sub>
 </p>
